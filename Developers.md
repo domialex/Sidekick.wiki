@@ -4,7 +4,7 @@ We encourage anyone that wants to try and help to do so in any way they can! We 
 # Patterns
 ## Dependency Injection
 We use the dependency injection pattern as recommended by Microsoft.
-https://docs.microsoft.com/en-us/dotnet/core/extensions/dependency-injection#:~:text=.NET%20supports%20the%20dependency%20injection%20%20%28DI%29%20software,is%20an%20object%20that%20another%20object%20depends%20on.
+https://docs.microsoft.com/en-us/dotnet/core/extensions/dependency-injection.
 
 ## MediatR
 https://github.com/jbogard/MediatR
