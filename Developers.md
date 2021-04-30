@@ -65,14 +65,27 @@ What we typically find in this layer are:
 ### Presentation Layer
 The last layer is the layer in which we present to the user. This is our UI.
 
-# Getting Started
-When developping, we recommend using the Sidekick.Presentation.Blazor project (not Electron). It compiles a lot faster. You will need to access the webpage manually through your browser though.
-
+# Debugging
+## Using the Debug Website
+When developping, we recommend using the Sidekick.Presentation.Blazor project (not Electron). It compiles a lot faster.
 If you are creating additional pages, feel free to add it to the Home screen. This view is there to help us developers be more efficient.
+
+Steps:
+- Run the Sidekick.Presentation.Blazor project
+- Open a browser webpage
+- Navigate manually to https://localhost:8081
+
+## Using Electron
+Sometimes, it is necessary to test using the full Electron process. This takes a lot more time to compile and be ready to test.
+
+Steps:
+- Run the Sidekick.Presentation.Blazor.Electron project
+- Attach to the running process
+  - Click on Debug -> Attach to process...
+  - Select Sidekick.Presentation.Blazor.Electron process
 
 ## Supported Tools
 - Visual Studio 2019
-- Visual Studio Code
 
 # Resources
 ## Official Path of Exile API
